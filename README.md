@@ -2,6 +2,8 @@
 
 This project contains the existing React/Vite to-do interface and an Express REST API. The API stores tasks in memory; restarting its process clears the collection.
 
+See [REPORT.md](./REPORT.md) for the implementation approach, algorithm choices, testing, and limitations.
+
 ## Run locally (Windows)
 
 Install Node.js and npm first. Open Command Prompt in the repository folder (the folder containing this README and `package.json`), then install dependencies:
