@@ -123,12 +123,3 @@ Example response (`200 OK`):
 }
 ```
 
-### Retrieve, update, and delete
-
-```sh
-curl.exe http://localhost:3000/tasks/your-task-id
-curl.exe -X PUT http://localhost:3000/tasks/your-task-id -H "Content-Type: application/json" -d "{\"title\":\"Ship release\",\"description\":\"Publish the checklist.\",\"completed\":true}"
-curl.exe -X DELETE http://localhost:3000/tasks/your-task-id
-```
-
-`PUT` requires both `title` and `description`; `completed` may be included. A successful delete returns `204 No Content`.
